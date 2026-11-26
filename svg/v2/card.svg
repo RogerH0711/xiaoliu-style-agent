@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0 H0 V24" fill="none" stroke="#D9D2C5" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+
+  <!-- 背景：紙色＋24px 方格 -->
+  <path d="M0 0 H800 V500 H0 Z" fill="#F4EFE6"/>
+  <path d="M0 0 H800 V500 H0 Z" fill="url(#grid)"/>
+
+  <!-- 標題＋芥末黃螢光筆條 -->
+  <rect x="40" y="70" width="306" height="14" rx="8" fill="#F2B33D"/>
+  <text x="40" y="82" font-size="34" font-weight="900" fill="#1F2A44">D 型正反器一張搞懂</text>
+
+  <!-- ===== 左半：D flip-flop 方塊符號 ===== -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- 接腳線 -->
+    <g fill="none" stroke="#1F2A44" stroke-width="3">
+      <path d="M76 170 H130"/>
+      <path d="M76 276 H130"/>
+      <path d="M290 170 H350"/>
+      <path d="M302 276 H350"/>
+    </g>
+    <!-- 硬陰影＋主體 -->
+    <rect x="136" y="132" width="160" height="190" rx="12" fill="#1F2A44"/>
+    <rect x="130" y="126" width="160" height="190" rx="12" fill="#F2B33D" stroke="#1F2A44" stroke-width="3"/>
+    <!-- 時脈三角形 -->
+    <path d="M130 262 L148 276 L130 290" fill="none" stroke="#1F2A44" stroke-width="1.5"/>
+    <!-- Q' 反相圈 -->
+    <circle cx="296" cy="276" r="6" fill="#F4EFE6" stroke="#1F2A44" stroke-width="3"/>
+    <!-- 接腳端點 -->
+    <g fill="#F4EFE6" stroke="#1F2A44" stroke-width="1.5">
+      <circle cx="76" cy="170" r="5"/>
+      <circle cx="76" cy="276" r="5"/>
+      <circle cx="350" cy="170" r="5"/>
+      <circle cx="350" cy="276" r="5"/>
+    </g>
+  </g>
+  <g fill="#1F2A44" font-weight="500">
+    <text x="142" y="177" font-size="20">D</text>
+    <text x="154" y="282" font-size="16">CLK</text>
+    <text x="278" y="177" font-size="20" text-anchor="end">Q</text>
+    <text x="278" y="283" font-size="20" text-anchor="end">Q'</text>
+    <text x="210" y="228" font-size="16" text-anchor="middle">D-FF</text>
+  </g>
+
+  <!-- 時脈波形：珊瑚紅點＝正緣取樣 -->
+  <text x="44" y="393" font-size="16" font-weight="500" fill="#1F2A44">CLK</text>
+  <path d="M96 402 H126 V372 H156 V402 H186 V372 H216 V402 H246 V372 H276 V402 H306 V372 H336" fill="none" stroke="#1F2A44" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#E4572E" stroke="#1F2A44" stroke-width="1.5">
+    <circle cx="126" cy="387" r="5"/>
+    <circle cx="186" cy="387" r="5"/>
+    <circle cx="246" cy="387" r="5"/>
+    <circle cx="306" cy="387" r="5"/>
+    <circle cx="50" cy="429" r="5"/>
+  </g>
+  <text x="62" y="435" font-size="16" font-weight="500" fill="#1F2A44">＝正緣取樣點</text>
+
+  <!-- ===== 右半：3 條重點 ===== -->
+  <!-- 重點 1（強調） -->
+  <rect x="416" y="118" width="290" height="64" rx="12" fill="#1F2A44"/>
+  <rect x="410" y="112" width="290" height="64" rx="12" fill="#F2B33D" stroke="#1F2A44" stroke-width="3"/>
+  <circle cx="436" cy="144" r="14" fill="#E4572E" stroke="#1F2A44" stroke-width="1.5"/>
+  <text x="436" y="151" font-size="20" font-weight="500" fill="#F4EFE6" text-anchor="middle">1</text>
+  <text x="458" y="151" font-size="20" font-weight="500" fill="#1F2A44">只在 clock 正緣取樣 D</text>
+
+  <!-- 重點 2 -->
+  <rect x="416" y="202" width="290" height="64" rx="12" fill="#1F2A44"/>
+  <rect x="410" y="196" width="290" height="64" rx="12" fill="#F4EFE6" stroke="#1F2A44" stroke-width="3"/>
+  <circle cx="436" cy="228" r="14" fill="#2A9D8F" stroke="#1F2A44" stroke-width="1.5"/>
+  <text x="436" y="235" font-size="20" font-weight="500" fill="#F4EFE6" text-anchor="middle">2</text>
+  <text x="458" y="235" font-size="20" font-weight="500" fill="#1F2A44">Q(next) = D</text>
+
+  <!-- 重點 3 -->
+  <rect x="416" y="286" width="290" height="64" rx="12" fill="#1F2A44"/>
+  <rect x="410" y="280" width="290" height="64" rx="12" fill="#F4EFE6" stroke="#1F2A44" stroke-width="3"/>
+  <circle cx="436" cy="312" r="14" fill="#2A9D8F" stroke="#1F2A44" stroke-width="1.5"/>
+  <text x="436" y="319" font-size="20" font-weight="500" fill="#F4EFE6" text-anchor="middle">3</text>
+  <text x="458" y="319" font-size="20" font-weight="500" fill="#1F2A44">常用來當暫存器的一個 bit</text>
+
+  <!-- 指向重點 1 的珊瑚紅指示線 -->
+  <g fill="none" stroke="#E4572E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M746 358 V144 H718" stroke-dasharray="6 10"/>
+    <path d="M728 136 L716 144 L728 152"/>
+  </g>
+
+  <!-- 小六（scale 0.6，線寬與陰影已補償；右前腳改為「指東西」） -->
+  <g id="xiaoliu" transform="translate(690 405) scale(0.6)" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-50" y="-25" width="120" height="70" rx="30" fill="#1F2A44"/>
+    <g fill="none" stroke="#1F2A44" stroke-width="5">
+      <path d="M-52 18 L-78 26 L-86 58"/><path d="M-36 30 L-56 42 L-60 62"/><path d="M-18 34 L-32 48 L-34 64"/>
+      <path d="M52 0 L84 -16 L92 -60"/><path d="M36 30 L56 42 L60 62"/><path d="M18 34 L32 48 L34 64"/>
+    </g>
+    <g fill="#E4572E" stroke="#1F2A44" stroke-width="2.5">
+      <circle cx="-86" cy="58" r="4"/><circle cx="-60" cy="62" r="4"/><circle cx="-34" cy="64" r="4"/>
+      <circle cx="92" cy="-60" r="4"/><circle cx="60" cy="62" r="4"/><circle cx="34" cy="64" r="4"/>
+    </g>
+    <rect x="-60" y="-35" width="120" height="70" rx="30" fill="#F2B33D" stroke="#1F2A44" stroke-width="5"/>
+    <line x1="0" y1="-35" x2="0" y2="-57" stroke="#1F2A44" stroke-width="5"/>
+    <circle cx="0" cy="-63" r="6" fill="#E4572E" stroke="#1F2A44" stroke-width="2.5"/>
+    <circle cx="-20" cy="-5" r="10" fill="#FFFFFF" stroke="#1F2A44" stroke-width="2.5"/>
+    <circle cx="20" cy="-5" r="10" fill="#FFFFFF" stroke="#1F2A44" stroke-width="2.5"/>
+    <circle cx="-18" cy="-8" r="4" fill="#1F2A44"/><circle cx="22" cy="-8" r="4" fill="#1F2A44"/>
+    <path d="M-14 10 Q0 26 14 10" fill="none" stroke="#1F2A44" stroke-width="2.5"/>
+  </g>
+
+  <!-- 頁尾條 -->
+  <path d="M0 468 H800 V500 H0 Z" fill="#1F2A44"/>
+  <text x="40" y="490" font-size="16" font-weight="500" fill="#FFFFFF">小六工作室</text>
+  <text x="760" y="490" font-size="16" font-weight="500" fill="#FFFFFF" text-anchor="end">CARD</text>
+
+  <!-- 四角 L 形對位標記（上方距畫布上緣 20px；下方距頁尾條上緣 20px） -->
+  <g fill="none" stroke="#1F2A44" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 36 V20 H36"/>
+    <path d="M764 20 H780 V36"/>
+    <path d="M20 432 V448 H36"/>
+    <path d="M764 448 H780 V432"/>
+  </g>
+</svg>
