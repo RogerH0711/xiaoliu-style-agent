@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0 L0 0 L0 24" fill="none" stroke="#D9D2C5" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+
+  <!-- 背景：紙色＋24px 方格 -->
+  <rect x="-10" y="-10" width="620" height="920" rx="8" fill="#F4EFE6"/>
+  <rect x="-10" y="-10" width="620" height="920" rx="8" fill="url(#grid)"/>
+
+  <!-- 四角 L 形對位標記 -->
+  <g fill="none" stroke="#1F2A44" stroke-width="1.5">
+    <path d="M20 36 L20 20 L36 20"/>
+    <path d="M564 20 L580 20 L580 36"/>
+    <path d="M20 832 L20 848 L36 848"/>
+    <path d="M564 848 L580 848 L580 832"/>
+  </g>
+
+  <!-- 上方標籤 -->
+  <rect x="46" y="62" width="216" height="36" rx="18" fill="#1F2A44"/>
+  <rect x="40" y="56" width="216" height="36" rx="18" fill="#2A9D8F" stroke="#1F2A44" stroke-width="3"/>
+  <text x="148" y="82" text-anchor="middle" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="16" font-weight="500" fill="#F4EFE6">成大甜點社・社課</text>
+
+  <!-- 標題＋螢光筆條 -->
+  <rect x="36" y="140" width="344" height="22" rx="8" fill="#F2B33D"/>
+  <text x="40" y="160" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="56" font-weight="900" fill="#1F2A44">戚風蛋糕實作</text>
+
+  <!-- 右上圓章 -->
+  <circle cx="516" cy="116" r="44" fill="#1F2A44"/>
+  <circle cx="510" cy="110" r="44" fill="#E4572E" stroke="#1F2A44" stroke-width="3"/>
+  <text x="510" text-anchor="middle" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="24" font-weight="500" fill="#F4EFE6"><tspan x="510" y="104">一起</tspan><tspan x="510" y="132">動手做</tspan></text>
+
+  <!-- 閃光裝飾 -->
+  <g stroke="#E4572E" stroke-width="3" fill="none">
+    <path d="M168 252 L168 272 M158 262 L178 262"/>
+    <path d="M446 232 L446 252 M436 242 L456 242"/>
+  </g>
+  <g stroke="#2A9D8F" stroke-width="3" fill="none">
+    <path d="M462 318 L462 334 M454 326 L470 326"/>
+    <path d="M140 336 L140 352 M132 344 L148 344"/>
+  </g>
+
+  <!-- 地板 -->
+  <rect x="136" y="552" width="340" height="16" rx="8" fill="#1F2A44"/>
+  <rect x="130" y="546" width="340" height="16" rx="8" fill="#2A9D8F" stroke="#1F2A44" stroke-width="3"/>
+
+  <!-- 小六（本地座標 = 規格尺寸，整隻 scale 1.5；本地線寬 2/1 → 實際 3/1.5，陰影 4 → 實際 6） -->
+  <g transform="translate(300 455) scale(1.5)">
+    <!-- 站立的腳（左右各 2） -->
+    <g fill="none" stroke="#1F2A44" stroke-width="2">
+      <path d="M-58 8 L-88 2 L-100 56"/>
+      <path d="M-46 33 L-66 40 L-76 56"/>
+      <path d="M58 8 L88 2 L100 56"/>
+      <path d="M46 33 L66 40 L76 56"/>
+    </g>
+    <g fill="#E4572E" stroke="#1F2A44" stroke-width="1">
+      <circle cx="-100" cy="56" r="4"/><circle cx="-76" cy="56" r="4"/>
+      <circle cx="100" cy="56" r="4"/><circle cx="76" cy="56" r="4"/>
+    </g>
+
+    <!-- 盤子＋戚風蛋糕 -->
+    <g transform="translate(0 -6)">
+      <rect x="-68" y="-84" width="144" height="16" rx="8" fill="#1F2A44"/>
+      <path transform="translate(4 4)" d="M-52 -150 A52 12 0 0 1 52 -150 L52 -96 Q52 -88 44 -88 L-44 -88 Q-52 -88 -52 -96 Z" fill="#1F2A44"/>
+      <rect x="-72" y="-88" width="144" height="16" rx="8" fill="#2A9D8F" stroke="#1F2A44" stroke-width="2"/>
+      <path d="M-52 -150 A52 12 0 0 1 52 -150 L52 -96 Q52 -88 44 -88 L-44 -88 Q-52 -88 -52 -96 Z" fill="#F2B33D" stroke="#1F2A44" stroke-width="2"/>
+      <path d="M-52 -150 L-52 -132 Q-44 -122 -36 -132 Q-26 -118 -16 -132 Q-6 -122 4 -132 Q16 -118 26 -132 Q36 -122 44 -132 Q50 -126 52 -134 L52 -150 Z" fill="#F4EFE6" stroke="#1F2A44" stroke-width="2"/>
+      <ellipse cx="0" cy="-150" rx="52" ry="12" fill="#F4EFE6" stroke="#1F2A44" stroke-width="2"/>
+      <ellipse cx="0" cy="-150" rx="12" ry="4" fill="#1F2A44"/>
+      <g fill="#E4572E" stroke="#1F2A44" stroke-width="1">
+        <circle cx="-30" cy="-157" r="7"/>
+        <circle cx="30" cy="-157" r="7"/>
+        <circle cx="0" cy="-165" r="7"/>
+      </g>
+    </g>
+
+    <!-- 身體＋硬陰影 -->
+    <rect x="-56" y="-31" width="120" height="70" rx="30" fill="#1F2A44"/>
+    <rect x="-60" y="-35" width="120" height="70" rx="30" fill="#F2B33D" stroke="#1F2A44" stroke-width="2"/>
+
+    <!-- 天線＋LED -->
+    <line x1="0" y1="-35" x2="0" y2="-57" stroke="#1F2A44" stroke-width="2"/>
+    <circle cx="0" cy="-63" r="6" fill="#E4572E" stroke="#1F2A44" stroke-width="1"/>
+
+    <!-- 端蛋糕的前腳（往外再往上，腳尖托住盤底） -->
+    <g fill="none" stroke="#1F2A44" stroke-width="2">
+      <path d="M-58 -14 L-92 -38 L-64 -72"/>
+      <path d="M58 -14 L92 -38 L64 -72"/>
+    </g>
+    <g fill="#E4572E" stroke="#1F2A44" stroke-width="1">
+      <circle cx="-64" cy="-72" r="4"/><circle cx="64" cy="-72" r="4"/>
+    </g>
+
+    <!-- 眼睛（瞳孔往上看蛋糕）＋開心嘴巴 -->
+    <circle cx="-20" cy="-8" r="10" fill="#FFFFFF" stroke="#1F2A44" stroke-width="1"/>
+    <circle cx="20" cy="-8" r="10" fill="#FFFFFF" stroke="#1F2A44" stroke-width="1"/>
+    <circle cx="-20" cy="-12" r="4" fill="#1F2A44"/>
+    <circle cx="20" cy="-12" r="4" fill="#1F2A44"/>
+    <path d="M-14 10 Q0 26 14 10" fill="none" stroke="#1F2A44" stroke-width="2"/>
+  </g>
+
+  <!-- 資訊卡 -->
+  <rect x="46" y="606" width="340" height="226" rx="12" fill="#1F2A44"/>
+  <rect x="40" y="600" width="340" height="226" rx="12" fill="#F4EFE6" stroke="#1F2A44" stroke-width="3"/>
+  <g font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+    <rect x="60" y="626" width="64" height="32" rx="16" fill="#2A9D8F"/>
+    <text x="92" y="648" text-anchor="middle" font-size="16" font-weight="500" fill="#F4EFE6">時間</text>
+    <text x="140" y="652" font-size="24" font-weight="500" fill="#1F2A44">12/16（二）19:00</text>
+    <line x1="60" y1="678" x2="360" y2="678" stroke="#1F2A44" stroke-width="1.5"/>
+
+    <rect x="60" y="698" width="64" height="32" rx="16" fill="#2A9D8F"/>
+    <text x="92" y="720" text-anchor="middle" font-size="16" font-weight="500" fill="#F4EFE6">地點</text>
+    <text x="140" y="724" font-size="24" font-weight="500" fill="#1F2A44">社辦</text>
+    <line x1="60" y1="750" x2="360" y2="750" stroke="#1F2A44" stroke-width="1.5"/>
+
+    <rect x="60" y="770" width="64" height="32" rx="16" fill="#E4572E"/>
+    <text x="92" y="792" text-anchor="middle" font-size="16" font-weight="500" fill="#F4EFE6">名額</text>
+    <text x="140" y="796" font-size="24" font-weight="500" fill="#1F2A44"><tspan fill="#E4572E">20</tspan> 人</text>
+  </g>
+
+  <!-- QR 卡 -->
+  <rect x="410" y="606" width="150" height="226" rx="12" fill="#1F2A44"/>
+  <rect x="404" y="600" width="150" height="226" rx="12" fill="#F2B33D" stroke="#1F2A44" stroke-width="3"/>
+  <rect x="416" y="614" width="126" height="132" rx="8" fill="#F4EFE6" stroke="#1F2A44" stroke-width="1.5"/>
+  <g transform="translate(-3 -1)">
+    <rect x="423.5" y="621.5" width="33" height="33" rx="9" fill="none" stroke="#1F2A44" stroke-width="3"/><circle cx="440" cy="638" r="7" fill="#1F2A44"/><rect x="507.5" y="621.5" width="33" height="33" rx="9" fill="none" stroke="#1F2A44" stroke-width="3"/><circle cx="524" cy="638" r="7" fill="#1F2A44"/><rect x="423.5" y="705.5" width="33" height="33" rx="9" fill="none" stroke="#1F2A44" stroke-width="3"/><circle cx="440" cy="722" r="7" fill="#1F2A44"/>
+    <circle cx="428" cy="674" r="4.5" fill="#1F2A44"/><circle cx="428" cy="686" r="4.5" fill="#1F2A44"/><circle cx="440" cy="662" r="4.5" fill="#1F2A44"/><circle cx="440" cy="674" r="4.5" fill="#1F2A44"/><circle cx="452" cy="686" r="4.5" fill="#1F2A44"/><circle cx="452" cy="698" r="4.5" fill="#1F2A44"/><circle cx="464" cy="626" r="4.5" fill="#1F2A44"/><circle cx="464" cy="638" r="4.5" fill="#1F2A44"/><circle cx="464" cy="650" r="4.5" fill="#1F2A44"/><circle cx="464" cy="662" r="4.5" fill="#1F2A44"/><circle cx="476" cy="638" r="4.5" fill="#1F2A44"/><circle cx="476" cy="650" r="4.5" fill="#1F2A44"/><circle cx="476" cy="686" r="4.5" fill="#1F2A44"/><circle cx="488" cy="626" r="4.5" fill="#1F2A44"/><circle cx="488" cy="650" r="4.5" fill="#1F2A44"/><circle cx="488" cy="710" r="4.5" fill="#1F2A44"/><circle cx="488" cy="722" r="4.5" fill="#1F2A44"/><circle cx="488" cy="734" r="4.5" fill="#1F2A44"/><circle cx="500" cy="638" r="4.5" fill="#1F2A44"/><circle cx="500" cy="674" r="4.5" fill="#1F2A44"/><circle cx="500" cy="710" r="4.5" fill="#1F2A44"/><circle cx="500" cy="722" r="4.5" fill="#1F2A44"/><circle cx="512" cy="734" r="4.5" fill="#1F2A44"/><circle cx="524" cy="662" r="4.5" fill="#1F2A44"/><circle cx="524" cy="674" r="4.5" fill="#1F2A44"/><circle cx="524" cy="686" r="4.5" fill="#1F2A44"/><circle cx="524" cy="710" r="4.5" fill="#1F2A44"/><circle cx="536" cy="662" r="4.5" fill="#1F2A44"/><circle cx="536" cy="698" r="4.5" fill="#1F2A44"/><circle cx="536" cy="734" r="4.5" fill="#1F2A44"/>
+  </g>
+  <text x="479" y="782" text-anchor="middle" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="24" font-weight="500" fill="#1F2A44">掃碼報名</text>
+  <text x="479" y="808" text-anchor="middle" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="16" font-weight="500" fill="#1F2A44">額滿為止</text>
+
+  <!-- 頁尾條 -->
+  <rect x="0" y="868" width="600" height="44" rx="8" fill="#1F2A44"/>
+  <text x="40" y="890" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="16" font-weight="500" fill="#FFFFFF">小六工作室</text>
+  <text x="560" y="890" text-anchor="end" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="16" font-weight="500" fill="#FFFFFF">POSTER</text>
+</svg>
